@@ -3,7 +3,7 @@
 - https://leetcode.com/problems/unique-paths/ (Demonstration)
 - https://leetcode.com/problems/unique-paths-ii/ or https://cses.fi/problemset/task/1638
 - https://leetcode.com/problems/minimum-path-sum/
-- https://leetcode.com/problems/longest-common-subsequence/ (Demonstration)
+- https://leetcode.com/problems/longest-common-subsequence/ or https://cses.fi/problemset/task/3403 (Demonstration)
 - https://leetcode.com/problems/edit-distance/ or https://cses.fi/problemset/task/1639
 
 # Bonus Exercises
