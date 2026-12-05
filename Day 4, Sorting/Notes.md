@@ -4,10 +4,17 @@
 
 # Exercises
 
+Using `std::sort`:
+
 - https://cses.fi/problemset/task/1621
   - Chapter 5.3.1 of [Guide to Competitive Programming](https://rmit.primo.exlibrisgroup.com/permalink/61RMIT_INST/1eukj0t/cdi_springer_books_10_1007_978_3_031_61794_2) discusses the efficiency of solving this problem in three different ways
 - https://prog4fun.csse.canterbury.ac.nz/mod/quiz/view.php?id=4331 (A)
 - https://cses.fi/problemset/task/2168
+
+Scheduling:
+
+- https://cses.fi/problemset/task/1629
+- https://prog4fun.csse.canterbury.ac.nz/mod/quiz/view.php?id=5997 (D)
 
 # Bonus Exercises
 
