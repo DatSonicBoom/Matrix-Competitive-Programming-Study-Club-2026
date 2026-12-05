@@ -1,6 +1,11 @@
+# Reading
+
+- Chapter 3.1.3 of [Guide to Competitive Programming](https://rmit.primo.exlibrisgroup.com/permalink/61RMIT_INST/1eukj0t/cdi_springer_books_10_1007_978_3_031_61794_2) discusses the appropriate input sizes for algorithms of particular time complexities
+
 # Exercises
 
 - https://cses.fi/problemset/task/1621
+  - Chapter 5.3.1 of [Guide to Competitive Programming](https://rmit.primo.exlibrisgroup.com/permalink/61RMIT_INST/1eukj0t/cdi_springer_books_10_1007_978_3_031_61794_2) discusses the efficiency of solving this problem in three different ways
 - https://prog4fun.csse.canterbury.ac.nz/mod/quiz/view.php?id=4331 (A)
 - https://cses.fi/problemset/task/1084
 
