@@ -1,5 +1,6 @@
 # Exercises
 
+- https://cses.fi/problemset/task/1621
 - https://prog4fun.csse.canterbury.ac.nz/mod/quiz/view.php?id=4331 (A)
 - https://cses.fi/problemset/task/1084
 
